@@ -1,6 +1,6 @@
 ##### Análisis
-* Firma de contrato
----
+* [Contrato](ver_contrato)
+----
 ##### Diseño
 ##### Construcción
 ##### Pruebas
