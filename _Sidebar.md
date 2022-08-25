@@ -1,5 +1,5 @@
 ##### Análisis
-* [Contrato](ver_contrato)
+* [Contrato](contrato_app)
 ----
 ##### Diseño
 ##### Construcción
