@@ -1,1 +1,2 @@
-La aplicación de veterinaria entre y se oficializó mediante la firma de las partes el día 23/10/2022
+La aplicación de veterinaria entre y se oficializó mediante la firma de las partes el día 23/10/2022.
+[ver](https://github.com/miguellealperez/AppVeterinaria/files/9428808/CONTRATO.APP.VETERINARIA-FIRMADO.pdf)
