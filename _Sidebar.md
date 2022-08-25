@@ -1,5 +1,5 @@
 ##### Análisis
-* [Firma de contrato]
+* Firma de contrato
 ---
 ##### Diseño
 ##### Construcción
