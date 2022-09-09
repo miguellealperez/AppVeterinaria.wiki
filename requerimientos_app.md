@@ -1,6 +1,6 @@
-| Código | Descripción | Usuario | Desarrollador |
-| --- | --- | --- | --- |
-| RQ01 |  |  |  |
-| RQ02 |  |  |  |
-| RQ03 |  |  |  |
-| RQ04 |  |  |  |
+| Código | Descripción | Usuario | Desarrollador | SI | NO | Justificación |
+| --- | --- | --- | --- | --- | --- | --- |
+| RQ01 |  |  |  |  |  |  |
+| RQ02 |  |  |  |  |  |  |
+| RQ03 |  |  |  |  |  |  |
+| RQ04 |  |  |  |  |  |  |
