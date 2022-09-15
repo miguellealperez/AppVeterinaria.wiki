@@ -1,13 +1,13 @@
-Desarrollar una aplicación para los sistemas computacionales y operativos con capacidad
-de correr Java Runtime Environment (JRE). Esto con el fin de ejecutar una aplicación que
-permitirá al cliente administrar su veterinaria desde estos sistemas. Con el objeto de tener
-el control de la historia clínica de todos los pacientes que la veterinaria llegue a tener.
+_Desarrollar una aplicación para los sistemas computacionales y operativos con capacidad_
+_de correr Java Runtime Environment (JRE). Esto con el fin de ejecutar una aplicación que_
+_permitirá al cliente administrar su veterinaria desde estos sistemas. Con el objeto de tener_
+_el control de la historia clínica de todos los pacientes que la veterinaria llegue a tener._
 
-La gestión de la veterinaria del cliente se realizará desde un computador, con la
-posibilidad de ingresar y retirar componentes de la historia clínica de los animales que
-acuden a la veterinaria. Por tal motivo la app está enfocada en tener un menú con la
-posibilidad de registrar un paciente, generar la historia clínica y que ésta quede guardada
-para futuras consultas del mismo paciente.
+_La gestión de la veterinaria del cliente se realizará desde un computador, con la_
+_posibilidad de ingresar y retirar componentes de la historia clínica de los animales que_
+_acuden a la veterinaria. Por tal motivo la app está enfocada en tener un menú con la_
+_posibilidad de registrar un paciente, generar la historia clínica y que ésta quede guardada_
+_para futuras consultas del mismo paciente._
 
 | Código | Descripción | Usuario | Desarrollador | SI | NO | Justificación |
 | --- | --- | --- | --- | --- | --- | --- |
