@@ -3,6 +3,8 @@ _de correr Java Runtime Environment (JRE). Esto con el fin de ejecutar una aplic
 _permitirá al cliente administrar su veterinaria desde estos sistemas. Con el objeto de tener_
 _el control de la historia clínica de todos los pacientes que la veterinaria llegue a tener._
 
+La aplicacion de interfaz
+
 _La gestión de la veterinaria del cliente se realizará desde un computador, con la_
 _posibilidad de ingresar y retirar componentes de la historia clínica de los animales que_
 _acuden a la veterinaria. Por tal motivo la app está enfocada en tener un menú con la_
