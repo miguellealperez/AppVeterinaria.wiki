@@ -14,7 +14,7 @@ para futuras consultas del mismo paciente.
 | RQ01 | Interfaz gráfica, Menú | Juan Monroy | Miguel Leal | **X** |  |  |
 | RQ02 | Opción para registro del animal | Juan Monroy | Miguel Leal | **X** |  |  |
 | RQ03 | Asignación de un número único para cada animal registrado | Juan Monroy | Miguel Leal | **X** |  |  |
-| RQ04 | Opción para registro en la historia clínica del animal | Juan Monroy | Miguel Leal | **X** |  |  |
+| RQ04 | Opción para registro en la historia clínica del animal con posibilidad de editarla | Juan Monroy | Miguel Leal | **X** |  |  |
 | RQ05 | Botón de acceso a la historia clínica de cada animal según sea su número de identificación suministrado en el registro | Juan Monroy | Miguel Leal | **X** |  |  |
 | RQ06 | Opción para generar una factura y que quede guardada en la historia clínica del animal | Juan Monroy | Miguel Leal | **X** |  |  |
 | RQ07 | Mostrar foto del animal al cual es consultado su historia clínica | Juan Monroy | Miguel Leal |  |  | Opcional |
