@@ -9,7 +9,7 @@
 | Datos entrada| correoelectrónico y contraseña |
 | Datos salida| N/A |
 | Actor | usuario |
-| Requerimiento  base  |
+| Requerimiento  base  |RQ01
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| |
