@@ -1,1 +1,3 @@
-El diagrama de clases lenguaje UML versión 2.5
+|CODIGO|NOMBRE|PRIORIDAD|
+|---|---|---|
+|C01|Autenticación del usuario|<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>|
