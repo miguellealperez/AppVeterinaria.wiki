@@ -30,4 +30,22 @@
 |  | 3.2. Mensaje en pantalla "Campo de datos vacíos"|
 |  | 3.3. Volver a la pantalla de autenticación|
 
+| Paso | Solución|
+| -----| ---- |
+| 4. Validar que el correoelectrónico sea valido | 4.1.   |
+|  | 4.2. |
+|  | 4.3. |
+
+| Paso | Solución|
+| -----| ---- |
+| 5. Validar que la contraseña sea alfanúmerica | 5.1.   |
+|  | 5.2. |
+|  | 5.3. |
+
+| Paso | Solución|
+| -----| ---- |
+| 6. Validar que los datos ingresados correspondan | 6.1.   |
+|  | 6.2. |
+|  | 6.3. |
+
 ## Excepciones
