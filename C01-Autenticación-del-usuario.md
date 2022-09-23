@@ -17,7 +17,7 @@
 ## Flujo
 | Actor | Sistema|
 | -----| ---- |
-| 1. Digitar los datos entrada |  |
+| 1. Digitar los datos de entrada |  |
 | 2. Hacer click sobre el botón "Ingresar"| 3. Validar que los campos no estén vacíos  |
 | | 4. Validar que el correoelectrónico sea valido|
 | | 5. Validar que la contraseña sea alfanúmerica|
