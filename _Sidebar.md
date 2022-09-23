@@ -7,7 +7,7 @@
 * [Requerimientos](requerimientos_app)
 ----
 ##### Diseño
-* [Diagrama Casos de uso](diagrama_app)
+* [Lista Casos de uso](diagrama_app)
 * [Diagrama ER & MR BD]()
 ----
 ##### Construcción
