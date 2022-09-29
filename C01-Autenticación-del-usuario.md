@@ -32,20 +32,20 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 4. Validar que el correoelectrónico sea valido | 4.1.   |
-|  | 4.2. |
-|  | 4.3. |
+| 4. Validar que el correoelectrónico sea valido | 4.1. Validar mediante expresiones regulares |
+|  | 4.2. Si el correo electrónico no cumple la estructura, Mensaje en pantalla "Correo electrónico no valido."|
+|  | 4.3. Volver a la pantalla de autenticación|
 
 | Paso | Solución|
 | -----| ---- |
-| 5. Validar que la contraseña sea alfanúmerica | 5.1.   |
-|  | 5.2. |
-|  | 5.3. |
+| 5. Validar que la contraseña sea alfanúmerica | 5.1. Validar mediante expresiones regulares |
+|  | 5.2. Si la contraseña no cumple la estructura, Mensaje en pantalla "Contraseña no cumple con el estandar."|
+|  | 5.3. Volver a la pantalla de autenticación|
 
 | Paso | Solución|
 | -----| ---- |
-| 6. Validar que los datos ingresados correspondan | 6.1.   |
-|  | 6.2. |
-|  | 6.3. |
+| 6. Validar que los datos ingresados correspondan | 6.1. Validar que correspondan los datos |
+|  | 6.2. Si corresponde, continuará a la siguiente pantalla. Caso contrario, Mensaje en pantalla "Los datos no corresponden con los del administrador." |
+|  | 6.3. Si no corresponden, Volver a la pantalla de autenticación|
 
 ## Excepciones
