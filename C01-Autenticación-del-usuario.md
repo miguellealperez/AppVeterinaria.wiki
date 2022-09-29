@@ -49,3 +49,8 @@
 |  | 6.3. Si no corresponden, Volver a la pantalla de autenticación|
 
 ## Excepciones
+
+| Error | Acción |
+| -----| ---- |
+|El modulo de persistencia no este disponible. <ClassNotFoundException> | Almacena en un archivo .log los datos del error y suspende la aplicación.|
+| Error en acción de persistencia. <SQLException> | Almacena en un archivo .log los datos del error y muestra en pantalla un mensaje presentando la causa del error. |
