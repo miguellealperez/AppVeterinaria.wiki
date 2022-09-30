@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Miguel Leal Perez -22/09/2022 |
 | Nombre | Crear Generador |
-| Descripción | Generar un nuevo informe para la historia clínica del animal con una facturación asociada. |
+| Descripción | Generar un nuevo registro para la historia clínica del animal con una facturación asociada. |
 | Datos entrada| Informe para la historia clínica, Nombre del procedimiento y valor. |
 | Datos salida| Factura de la consulta. |
 | Actor | usuario |
