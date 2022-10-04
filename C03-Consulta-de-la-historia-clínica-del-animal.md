@@ -9,7 +9,7 @@
 | Datos entrada| ID del animal. |
 | Datos salida| tipo de animal, género, nombre, peso, edad, datos del dueño y la historia clínica. |
 | Actor | usuario |
-| Requerimiento  base  |RQ03
+| Requerimiento  base  |[RQ03](requerimientos_app)
 | Precondiciones  | Estar autenticado en la aplicación y haber hecho el registro del animal. |
 | Postcondiciones | N/A |
 | Mockup| ![image](https://user-images.githubusercontent.com/112134240/193161891-2374128a-e0a4-480d-b40f-f9e067e6fa7c.png) |
