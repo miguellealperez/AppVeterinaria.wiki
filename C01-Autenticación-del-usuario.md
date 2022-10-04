@@ -9,7 +9,7 @@
 | Datos entrada| correoelectrónico y contraseña |
 | Datos salida| N/A |
 | Actor | usuario |
-| Requerimiento  base  |RQ01
+| Requerimiento  base  |[RQ01](requerimientos_app)
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup|![image](https://user-images.githubusercontent.com/112134240/193136232-ba078ee1-5597-4954-95cd-1511cab3268a.png)|
