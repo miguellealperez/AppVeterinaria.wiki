@@ -9,7 +9,7 @@
 | Datos entrada| tipo de animal, género, nombre, peso, edad, datos del dueño y la historia clínica. |
 | Datos salida| N/A |
 | Actor | usuario |
-| Requerimiento  base  |RQ02
+| Requerimiento  base  |[RQ02](requerimientos_app)
 | Precondiciones  | Estar autenticado en la aplicación |
 | Postcondiciones | N/A |
 | Mockup| ![image](https://user-images.githubusercontent.com/112134240/193159324-64ae343a-7ff9-46db-8c0d-7701ad47fb0b.png) |
