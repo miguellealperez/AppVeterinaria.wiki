@@ -9,7 +9,7 @@
 ##### Diseño
 * [Lista Casos de uso](list_casos_app)
 * [Diagrama Casos de uso](diagrama_casos_app)
-* [Diagrama enidades](diagrama_entidades)
+* [Diagrama entidades](diagrama_entidades)
 * [Diagrama Conceptual](diagrama_conceptual)
 ----
 ##### Construcción
