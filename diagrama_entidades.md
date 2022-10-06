@@ -1,3 +1,3 @@
 |Diseño conceptual|
 |---|
-|![image](https://user-images.githubusercontent.com/112134240/194412862-b751fc98-7ac2-46db-9631-c2019e1f8f73.png)|
+|![image](https://user-images.githubusercontent.com/112134240/194414451-e345f8cd-4e63-4545-9dd8-701521ec8d62.png)|
