@@ -1,7 +1,8 @@
 Mi nombre es **Miguel Angel Leal Perez.**
-* Soy estudiante de Ing. de sistemas 
+* Soy estudiante de Ing. de sistemas de la Universidad Central
 * Actualmente me encuentro en 5to semestre.
 * Repositorio de proyectos de Ingeniería de Software
+* Contactame: mlealp@ucentral.edu.co
 # Objeto
 Desarrollar una aplicación para los sistemas computacionales y operativos con capacidad
 de correr Java Runtime Environment (JRE). Esto con el fin de ejecutar una aplicación que
