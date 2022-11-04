@@ -10,7 +10,8 @@
 * [Lista Casos de uso](list_casos_app)
 * [Diagrama Casos de uso](diagrama_casos_app)
 * [Diagrama entidades](diagrama_entidades)
-* [Modelo de dominio](diagrama_conceptual)
+* [Diagrama de dominio](diagrama_dominio)
+* [Diagrama de clases](diagrama_conceptual)
 ----
 ##### Construcción
 * [Codificación del diseño]()
