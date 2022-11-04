@@ -9,7 +9,7 @@ _La gestión de la veterinaria radica en la posibilidad de ingresar y retirar co
 
 | Código | Descripción | Usuario | Desarrollador | SI | NO Justificación |
 | --- | --- | --- | --- | --- | --- |
-| RQ01 | **Autenticar** el usuario (Veterinario) con un correo electrónico y una contraseña alfanumérica. | Juan Monroy | Miguel Leal | **X** |  |
+| RQ01 | **Autenticar** el cliente con un correo electrónico y una contraseña alfanumérica. | Juan Monroy | Miguel Leal | **X** |  |
 | RQ02 | **Registrar** un animal con los siguientes datos: un número de identificación de 5 dígitos que se genere automáticamente, un tipo, un género, un nombre, un peso, una edad, una foto (opcional), un campo para los datos del dueño y la historia clínica, adicionalmente que valide que ninguno de estos campos estén vacíos y que sean congruentes. | Juan Monroy | Miguel Leal | **X** |  |
 | RQ03 | **Consultar** el historial clínico de un animal solo ingresando el número de 5 dígitos y que valide que el campo no esté vacío y sea congruente. | Juan Monroy | Miguel Leal | **X** |  |
 | RQ04 | **Generar** un nuevo informe para la historia clínica del animal con una facturación asociada a ésta y que se guarde en una base de datos. | Juan Monroy | Miguel Leal | **X** |  |
