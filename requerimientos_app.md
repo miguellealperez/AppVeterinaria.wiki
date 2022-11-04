@@ -3,9 +3,9 @@ _de correr Java Runtime Environment (JRE). Esto con el fin de ejecutar una aplic
 _permitirá al cliente administrar su veterinaria desde estos sistemas. Con el objeto de tener_
 _el control de la historia clínica de todos los pacientes que la veterinaria llegue a tener._
 
-_La aplicacion es de interfaz gráfica._
+_La aplicación es de interfaz gráfica._
 
-_La gestión de la veterinaria radica en la posibilidad de ingresar y retirar componentes de la historia clínica de las mascotas que acuden a la veterinaria en calidad de pacientes. Por tal motivo la app está enfocada en tener un menú con la posibilidad de registrar un cliente, generar la historia clínica de su mascota(s) y que éste quede guardada para futuras consultas._
+_La gestión de la veterinaria radica en la posibilidad de ingresar y retirar componentes de la historia clínica de las mascotas que acuden a la veterinaria en calidad de pacientes. Por tal motivo la app está enfocada en tener un menú con la posibilidad de registrar un cliente de la veterinaria, generar la historia clínica de su mascota o mascotas y que éste quede guardada para futuras consultas._
 
 | Código | Descripción | Usuario | Desarrollador | SI | NO Justificación |
 | --- | --- | --- | --- | --- | --- |
