@@ -5,11 +5,7 @@ _el control de la historia clínica de todos los pacientes que la veterinaria ll
 
 _La aplicacion es de interfaz gráfica._
 
-_La gestión de la veterinaria del cliente se realizará desde un computador, con la_
-_posibilidad de ingresar y retirar componentes de la historia clínica de los animales que_
-_acuden a la veterinaria. Por tal motivo la app está enfocada en tener un menú con la_
-_posibilidad de registrar un paciente, generar la historia clínica y que ésta quede guardada_
-_para futuras consultas del mismo paciente._
+_La gestión de la veterinaria radica en la posibilidad de ingresar y retirar componentes de la historia clínica de las mascotas que acuden a la veterinaria en calidad de pacientes. Por tal motivo la app está enfocada en tener un menú con la posibilidad de registrar un cliente, generar la historia clínica de su mascota(s) y que éste quede guardada para futuras consultas._
 
 | Código | Descripción | Usuario | Desarrollador | SI | NO Justificación |
 | --- | --- | --- | --- | --- | --- |
