@@ -7,4 +7,4 @@ Mi nombre es **Miguel Angel Leal Perez.**
 * Soy estudiante de Ing. de sistemas de la Universidad Central
 * Actualmente me encuentro en 5to semestre.
 * Repositorio de proyectos de Ingeniería de Software
-* Contactame: mlealp@ucentral.edu.co
+* Contáctame: mlealp@ucentral.edu.co
