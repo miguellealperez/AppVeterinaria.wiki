@@ -1,7 +1,7 @@
 # Objeto
 Tener el control de la historia clínica de todos los pacientes que la veterinaria llegue a tener.
 # Descripción del proyecto
-La gestión de la veterinaria radica en la posibilidad de ingresar y retirar componentes de la historia clínica de las mascotas que acuden a la veterinaria en calidad de paciente. Por tal motivo la app está enfocada en tener un menú con la posibilidad de registrar un cliente, generar la historia clínica de su mascota(s) y que éste quede guardada para futuras consultas.
+La gestión de la veterinaria radica en la posibilidad de ingresar y retirar componentes de la historia clínica de las mascotas que acuden a la veterinaria en calidad de pacientes. Por tal motivo la app está enfocada en tener un menú con la posibilidad de registrar un cliente, generar la historia clínica de su mascota(s) y que éste quede guardada para futuras consultas.
 # Presentación
 Mi nombre es **Miguel Angel Leal Perez.**
 * Soy estudiante de Ing. de sistemas de la Universidad Central
