@@ -1,15 +1,14 @@
-_Desarrollar una aplicación para los sistemas computacionales y operativos con capacidad_
-_de correr Java Runtime Environment (JRE). Esto con el fin de ejecutar una aplicación que_
+_Desarrollar una aplicación para los sistemas web. Esto con el fin de ejecutar una aplicación que_
 _permitirá al cliente administrar su veterinaria desde estos sistemas. Con el objeto de tener_
 _el control de la historia clínica de todos los pacientes que la veterinaria llegue a tener._
 
-_La aplicación es de interfaz gráfica._
+_La aplicación web es con interfaz gráfica._
 
 _La gestión de la veterinaria radica en la posibilidad de ingresar y retirar componentes de la historia clínica de las mascotas que acuden a la veterinaria en calidad de pacientes. Por tal motivo la app está enfocada en tener un menú con la posibilidad de registrar un cliente de la veterinaria, generar la historia clínica de su mascota o mascotas y que éste quede guardada para futuras consultas._
 
 | Código | Descripción | Usuario | Desarrollador | SI | NO Justificación |
 | --- | --- | --- | --- | --- | --- |
-| RQ01 | **Autenticar** el cliente con un correo electrónico y una contraseña alfanumérica. | Juan Monroy | Miguel Leal | **X** |  |
-| RQ02 | **Registrar** un animal con los siguientes datos: un número de identificación de 5 dígitos que se genere automáticamente, un tipo, un género, un nombre, un peso, una edad, una foto (opcional), un campo para los datos del dueño y la historia clínica, adicionalmente que valide que ninguno de estos campos estén vacíos y que sean congruentes. | Juan Monroy | Miguel Leal | **X** |  |
-| RQ03 | **Consultar** el historial clínico de un animal solo ingresando el número de 5 dígitos y que valide que el campo no esté vacío y sea congruente. | Juan Monroy | Miguel Leal | **X** |  |
-| RQ04 | **Generar** un nuevo informe para la historia clínica del animal con una facturación asociada a ésta y que se guarde en una base de datos. | Juan Monroy | Miguel Leal | **X** |  |
+| RQ01 | **Autenticar** el cliente de la aplicación con un correo electrónico y una contraseña alfanumérica. | Juan Monroy | Miguel Leal | **X** |  |
+| RQ02 | **Registrar** un cliente con los siguientes datos: un número de identificación, nombres, apellidos, telefono y correo de contacto. Registrar una mascota del cliente con un número de identificación de 5 dígitos que se genere automáticamente, un tipo, un género, un nombre, un peso, una edad, una foto (opcional), un campo para la historia clínica de otra veterinaria (opcional), adicionalmente que valide que ninguno de estos campos estén vacíos y que sean congruentes. | Juan Monroy | Miguel Leal | **X** |  |
+| RQ03 | **Consultar** el historial clínico de una mascota solo ingresando el número de identificación del dueño o el de la mascota y que valide que el campo no esté vacío y sea congruente. | Juan Monroy | Miguel Leal | **X** |  |
+| RQ04 | **Facturar** una nueva transacción por tipo de servicio [Clínico, preventivo, suministración de medicamiento, vacunas y otros productos y protección de la salud humana] dirigido al cliente y su mascota, adicionalmente un campo para generar un informe para la historia clínica de la mascota para posteriores consultas, con una facturación asociada a ésta y que se guarde en una base de datos. | Juan Monroy | Miguel Leal | **X** |  |
