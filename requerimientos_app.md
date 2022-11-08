@@ -8,7 +8,7 @@ _La gestión de la veterinaria radica en la posibilidad de ingresar y retirar co
 
 | Código | Descripción | Usuario | Desarrollador | SI | NO Justificación |
 | --- | --- | --- | --- | --- | --- |
-| RQ01 | **Autenticar** el cliente de la aplicación con un correo electrónico y una contraseña alfanumérica. | Juan Monroy | Miguel Leal | **X** |  |
+| RQ01 | **Autenticar** el usuario con un correo electrónico y una contraseña alfanumérica. | Juan Monroy | Miguel Leal | **X** |  |
 | RQ02 | **Registrar** un cliente de la veterinaria con los siguientes datos: un número de identificación, nombres, apellidos, telefono y correo de contacto. Registrar una mascota del cliente con un número de identificación de 5 dígitos que se genere automáticamente, un tipo, un género, un nombre, un peso, una edad, una foto (opcional), un campo para la historia clínica de otra veterinaria (opcional), adicionalmente que valide que ninguno de estos campos estén vacíos y que sean congruentes. | Juan Monroy | Miguel Leal | **X** |  |
 | RQ03 | **Consultar** el historial clínico de una mascota solo ingresando el número de identificación del dueño o el de la mascota y que valide que el campo no esté vacío y sea congruente. | Juan Monroy | Miguel Leal | **X** |  |
 | RQ04 | **Facturar** una nueva transacción por tipo de servicio [Clínico, preventivo, suministración de medicamiento, vacunas u otros productos o protección de la salud humana] dirigido al cliente y su mascota, adicionalmente un campo para generar un informe para la historia clínica de la mascota para posteriores consultas, con una facturación asociada a ésta y que se guarde en una base de datos. | Juan Monroy | Miguel Leal | **X** |  |
