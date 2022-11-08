@@ -45,7 +45,7 @@
 | Paso | Solución|
 | -----| ---- |
 | 6. Validar que los datos ingresados correspondan | 6.1. Validar que correspondan los datos |
-|  | 6.2. Si corresponde, continuará a la siguiente pantalla. Caso contrario, Mensaje en pantalla "Los datos no corresponden con los del administrador." |
+|  | 6.2. Si corresponde, continuará a la página principal de la app. Caso contrario, Mensaje en pantalla "La combinación de caracteres no corresponden al usuario registrado" |
 |  | 6.3. Si no corresponden, Volver a la pantalla de autenticación|
 
 ## Excepciones
