@@ -6,11 +6,11 @@
 | Autor | Miguel Leal Perez -22/09/2022 |
 | Nombre | Crear Autenticación |
 | Descripción | Autenticar el usuario con un correo electrónico y una contraseña alfanumérica. |
-| Datos entrada| correoelectrónico y contraseña |
-| Datos salida| N/A |
+| Datos entrada| correoelectrónico y contraseña del usuario|
+| Datos salida| Direccionamieto a la página principal de la app |
 | Actor | usuario |
 | Requerimiento  base  |[RQ01](requerimientos_app)
-| Precondiciones  | N/A|
+| Precondiciones  | El correo y contraseña del usuario debe haber sido suministrado al desarrollador para incluirlo en la base de datos|
 | Postcondiciones | N/A |
 | Mockup|![image](https://user-images.githubusercontent.com/112134240/193136232-ba078ee1-5597-4954-95cd-1511cab3268a.png)|
 
