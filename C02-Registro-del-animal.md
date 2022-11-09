@@ -5,9 +5,9 @@
 | -----| ---- |
 | Autor | Miguel Leal Perez -22/09/2022 |
 | Nombre | Crear Registro |
-| Descripción | Registrar un animal con un número de identificación de 5 dígitos, un tipo, un género, un nombre, un peso, una edad, un campo para los datos del dueño y la historia clínica. |
-| Datos entrada| tipo de animal, género, nombre, peso, edad, datos del dueño y la historia clínica. |
-| Datos salida| N/A |
+| Descripción | Registrar un Cliente con un número de identificación, nombres, apellidos y telefono. También una mascota con un número de identificación de 5 dígitos generado automáticamente, un tipo, un género, un nombre, un peso, una edad, un campo para la historia clínica de otra veterinaria. |
+| Datos entrada|Número de identificación, nombres, apellidos, teléfono, tipo de mascota, género, nombre, peso, edad y la historia clínica de otra veterinaria. |
+| Datos salida| Direccionamiento a la página principal |
 | Actor | usuario |
 | Requerimiento  base  |[RQ02](requerimientos_app)
 | Precondiciones  | Estar autenticado en la aplicación |
@@ -19,7 +19,7 @@
 | -----| ---- |
 | 1. Digitar los datos de entrada |  |
 | 2. Hacer click sobre el botón "Registrar"| 3. Validar que los campos no estén vacíos |
-| | 4. Validar que el número de identificación sea de 5 dígitos|
+| | 4. Validar que el número de identificación sea congruente|
 | | 5. Validar que el peso sea congruente |
 | | 6. Validar que la edad sea congruente
 
@@ -32,7 +32,7 @@
 
 | Paso | Solución|
 | -----| ---- |
-|4. Validar que el número de identificación sea de 5 dígitos | 4.1. Validar mediante expresiones regulares |
+|4. Validar que el número de identificación sea congruente | 4.1. Validar mediante expresiones regulares |
 |  | 4.2. Si el númer no cumple la estructura, Mensaje en pantalla "ID no valido."|
 |  | 4.3. Volver a la pantalla de registro. |
 
