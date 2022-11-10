@@ -13,7 +13,7 @@ _La gestión de la veterinaria radica en la posibilidad de ingresar y retirar co
 | RQ03 | **Consultar** el historial clínico de una mascota solo ingresando el número de identificación del cliente o el de la mascota del cliente y que valide que el campo no esté vacío y sea congruente. | Juan Monroy | Miguel Leal | **X** |  |
 | RQ04 | **Facturar** una nueva transacción por tipo de servicio [Clínico, preventivo, suministración de medicamiento, vacunas u otros productos o protección de la salud humana] dirigido al cliente y su mascota, adicionalmente un campo para generar un informe para la historia clínica de la mascota para posteriores consultas, con una facturación asociada a ésta y que se guarde en una base de datos. | Juan Monroy | Miguel Leal | **X** |  |
 | RQ05 | **Agendar** una cita para el cliente con fecha, hora y notificación vía correo electrónico. | Juan Monroy | Miguel Leal | **X** |  |
-| RQ06 | **Diagnosticar** una mascota del cliente y generar registro en la historia clínica del diagnóstico. | Juan Monroy | Miguel Leal | **X** |  |
+| RQ06 | **Diagnosticar** una mascota del cliente y generar registro en la historia clínica de la mascota. | Juan Monroy | Miguel Leal | **X** |  |
 
 
 `https://www.fao.org/3/y2006s/y2006s0e.htm`
