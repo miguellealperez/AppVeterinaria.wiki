@@ -12,7 +12,7 @@
 | Requerimiento  base  |[RQ02](requerimientos_app)
 | Precondiciones  | Estar autenticado en la aplicación |
 | Postcondiciones | N/A |
-| Mockup| ![image](https://user-images.githubusercontent.com/112134240/200700891-9d68fd77-b0be-4ab4-82d7-d6d6b54edc97.png) |
+| Mockup| ![image](https://user-images.githubusercontent.com/112134240/201212048-512d6e22-4e43-4868-af17-7c3a5000bac8.png) |
 
 ## Flujo
 | Actor | Sistema|
