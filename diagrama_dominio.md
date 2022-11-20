@@ -1,3 +1,3 @@
 |Modelo de dominio|
 |---|
-|![image](https://user-images.githubusercontent.com/112134240/202886778-1019293d-04f5-4916-963b-50f3b337b14f.png)|
+|![image](https://user-images.githubusercontent.com/112134240/202926303-98868953-d613-4b5a-a196-12e60959902b.png)|
