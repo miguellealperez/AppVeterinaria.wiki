@@ -6,9 +6,9 @@
 | Autor | Miguel Leal Perez -22/09/2022 |
 | Nombre | Crear Consulta |
 | Descripción | Consultar el historial clínico de un animal solo ingresando el número de identificación de 5 dígitos. |
-| Datos entrada| ID del animal. |
+| Datos entrada| ID de la mascota. |
 | Datos salida| tipo de animal, género, nombre, peso, edad, datos del dueño y la historia clínica. |
-| Actor | usuario |
+| Actor | Veterinario |
 | Requerimiento  base  |[RQ03](requerimientos_app)
 | Precondiciones  | Estar autenticado en la aplicación y haber hecho el registro del animal. |
 | Postcondiciones | N/A |
