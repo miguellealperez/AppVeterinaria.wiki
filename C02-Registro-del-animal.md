@@ -8,7 +8,7 @@
 | Descripción | Registrar un Cliente con un número de identificación, nombres, apellidos y telefono. También una mascota con un número de identificación de 5 dígitos generado automáticamente, un tipo, un género, un nombre, un peso, una edad, un campo para la historia clínica de otra veterinaria. |
 | Datos entrada|Número de identificación, nombres, apellidos, teléfono, tipo de mascota, género, nombre, peso, edad y la historia clínica de otra veterinaria. |
 | Datos salida| Direccionamiento a la página principal |
-| Actor | usuario |
+| Actor | Veterinario |
 | Requerimiento  base  |[RQ02](requerimientos_app)
 | Precondiciones  | Estar autenticado en la aplicación |
 | Postcondiciones | N/A |
