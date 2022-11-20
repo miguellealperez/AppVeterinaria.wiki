@@ -12,7 +12,7 @@
 | Requerimiento  base  |[RQ03](requerimientos_app)
 | Precondiciones  | Estar autenticado en la aplicación y haber hecho el registro del animal. |
 | Postcondiciones | N/A |
-| Mockup| ![image](https://user-images.githubusercontent.com/112134240/201214237-8e7bbd9c-ece5-4b92-8ef4-e90e0ea4d86a.png) |
+| Mockup| ![image](https://user-images.githubusercontent.com/112134240/202879916-4543f602-e08e-4829-ae3a-f69f00edc66b.png) |
 
 ## Flujo
 | Actor | Sistema|
