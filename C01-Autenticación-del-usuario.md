@@ -8,7 +8,7 @@
 | Descripción | Autenticar el usuario con un correo electrónico y una contraseña alfanumérica. |
 | Datos entrada| correoelectrónico y contraseña del usuario|
 | Datos salida| Direccionamieto a la página principal de la app |
-| Actor | usuario |
+| Actor | Veterinario |
 | Requerimiento  base  |[RQ01](requerimientos_app)
 | Precondiciones  | El correo y contraseña del usuario debe haber sido suministrado al desarrollador para incluirlo en la base de datos|
 | Postcondiciones | N/A |
