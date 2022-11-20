@@ -4,15 +4,15 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Miguel Leal Perez -22/09/2022 |
-| Nombre | Crear Generador |
-| Descripción | Generar una nueva facturación para un cliente por tipo de servicio y opcionalmente el informe para la historia clínica de la mascota del cliente. |
-| Datos entrada| ID del cliente, Informe para la historia clínica de la mascota, Tipo de procedimiento y valor. |
+| Nombre | Crear Facturación |
+| Descripción | Generar una nueva facturación para un cliente por tipo de servicio y opcionalmente el generar el registro para la historia clínica de la mascota del cliente. |
+| Datos entrada| ID del cliente, Registro para la historia clínica de la mascota, Tipo de procedimiento y valor. |
 | Datos salida| Facturación. |
 | Actor | usuario |
 | Requerimiento  base  |[RQ04](requerimientos_app)
 | Precondiciones  | Estar autenticado en la aplicación y haber hecho el registro del cliente. |
 | Postcondiciones | N/A |
-| Mockup| ![image](https://user-images.githubusercontent.com/112134240/193163984-8d5bdc92-9722-41a8-927b-0fd1e9fb42ae.png) |
+| Mockup| ![image](https://user-images.githubusercontent.com/112134240/202880263-bb67e10a-40c7-45cb-bf88-2178aaec5a13.png) |
 
 ## Flujo
 | Actor | Sistema|
