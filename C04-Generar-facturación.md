@@ -12,7 +12,7 @@
 | Requerimiento  base  |[RQ04](requerimientos_app)
 | Precondiciones  | Estar autenticado en la aplicación y haber hecho el registro del cliente. |
 | Postcondiciones | N/A |
-| Mockup| ![image](https://user-images.githubusercontent.com/112134240/202880263-bb67e10a-40c7-45cb-bf88-2178aaec5a13.png) |
+| Mockup| ![image](https://user-images.githubusercontent.com/112134240/202880341-22a5207a-da48-45be-99df-79263642e037.png) |
 
 ## Flujo
 | Actor | Sistema|
