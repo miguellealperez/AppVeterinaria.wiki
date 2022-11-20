@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Miguel Leal Perez -22/09/2022 |
 | Nombre | Crear Consulta |
-| Descripción | Consultar el historial clínico de un animal solo ingresando el número de identificación de 5 dígitos. |
+| Descripción | Consultar el historial clínico de una mascota solo ingresando el número de identificación del cliente o el del paciente de 5 dígitos. |
 | Datos entrada| ID de la mascota. |
 | Datos salida| tipo de animal, género, nombre, peso, edad, datos del dueño y la historia clínica. |
 | Actor | Veterinario |
