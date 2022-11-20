@@ -3,10 +3,10 @@
 ## Identificación
 | Campo| Información|
 | -----| ---- |
-| Autor | Miguel Leal Perez -22/09/2022 |
+| Autor | Miguel Leal Perez 22/09/2022 |
 | Nombre | Agendar cita |
-| Descripción | Agendar una cita para un cliente y que se le notifique vía email |
-| Datos entrada| ID del cliente, Registro para la historia clínica de la mascota, Tipo de procedimiento y valor. |
+| Descripción | Agendar una cita para un cliente con fecha, hora y que se le notifique vía email  |
+| Datos entrada| correo del cliente, fecha y hora dispuestos por el cliente. |
 | Datos salida| Notificación vía email |
 | Actor | Veterinario |
 | Requerimiento  base  |[RQ05](requerimientos_app)
@@ -18,23 +18,27 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Digitar los datos de entrada |  |
-| 2. Hacer clic sobre el botón "Generar"| 3. Validar que los campos no estén vacíos |
-| | 4. Validar que el valor del procedimiento no sea negativo|
-| | 5. Generar el informe para la historia y la factura de la factura |
+| 2. Hacer clic sobre el botón "Agendar"| 3. Validar que los campos no estén vacíos. |
+| | 4. Validar que la fecha y hora estén disponibles.|
+| | 5. Enviar el correo electrónico. |
 
 ## Flujo Alterno
 | Paso | Solución|
 | -----| ---- |
 | 3. Validar que los campos no estén vacíos | 3.1. Si están vacíos no se podrán registrar  |
 |  | 3.2. Mensaje en pantalla "Campo de datos vacíos"|
-|  | 3.3. Volver a la pantalla de registro. |
 
 | Paso | Solución|
 | -----| ---- |
-|4. Validar que el valor del procedimiento no sea negativo | 4.1. Validar mediante expresiones regulares |
-|  | 4.2. Si el número no cumple la estructura, Mensaje en pantalla "Valor no valido. No puede ser negativo."|
-|  | 4.3. Volver a la pantalla de generar. |
+|4. Validar que la fecha y hora estén disponibles. | 4.1.  |
+|  | 4.2. |
+|  | 4.3. |
 
+| Paso | Solución|
+| -----| ---- |
+|5. Enviar el correo electrónico. | 5.1.  |
+|  | 5.2. |
+|  | 5.3. |
 
 ## Excepciones
 
